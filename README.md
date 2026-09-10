@@ -131,14 +131,7 @@ Superstore Sales Dataset
 * Market: US retail
 * Period: January 2011 – December 2014
 * Level: Order-line / product transaction level
-
-▶️ How to Run
-
-1. Open the notebook in Google Colab.
-2. Upload Superstore.csv when prompted.
-3. Run the cells sequentially or select Runtime → Run all.
-4. The notebook generates the analytical reports, dashboard, forecasts, and other project outputs.
-
+                                        
 👤 Project Context
 
 This project was developed as an MIS and business analytics internship project, with emphasis on business reporting, dashboard development, data analysis, forecasting, and internal business information support.                    
